@@ -1,0 +1,1 @@
+# ff-equipment-bingo
